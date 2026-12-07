@@ -15,9 +15,12 @@ Rather than step-by-step portal screenshots, every project in this repository do
 ### Track 1: Mobile MDM & MAM Architecture
 | Project | Scope | Status |
 | --- | --- | --- |
-| [Modern Apple ADE Enrollment Policies](docs/01-mobile-mdm/apple-ade-enrollment-policies.md) | Intune 2606+ Enrollment Policies vs. legacy Profiles, Enrollment Time Grouping (ETG), Just-in-Time (JIT) registration, Platform Restrictions, default token policies | WIP |
-| [Android Enterprise & BYOD MAM](docs/01-mobile-mdm/android-enterprise-mam.md) | Personally-Owned Work Profile vs. Fully Managed, iOS/Android App Protection Policies, Conditional Access without MDM enrollment | Planned |
-| [Mobile Incident Playbooks](docs/01-mobile-mdm/mobile-incident-playbooks.md) | APNs renewal hygiene, Selective Wipe vs. Retire behavior, Conditional Access sign-in log diagnosis | Planned |
+| [Modern Apple ADE Enrollment Policies](docs/01-mobile-mdm/apple-ade-enrollment-policies.md) | Intune 2606+ Enrollment Policies vs. legacy Profiles, Enrollment Time Grouping (ETG), Platform Restrictions, default token policies, bulk Graph reassignment script (`Migrate-AppleADEAssignments.ps1`) | Complete |
+| [iOS/iPadOS Configuration, DDM & JIT Registration](docs/01-mobile-mdm/ios-config-ddm-jit.md) | Declarative Device Management (DDM) software updates, Passcode & App Settings, Settings Catalog baselines, Entra SSO app extension for Just-in-Time (JIT) registration | Planned |
+| [iOS/iPadOS Compliance & App Protection (MAM)](docs/01-mobile-mdm/ios-compliance-and-mam.md) | iOS Compliance Policies & JIT remediation, App Protection Policies (DLP/Conditional Launch), App Configuration, Conditional Access (Compliant vs. BYOD MAM) | Planned |
+| [Android Enterprise & BYOD MAM](docs/01-mobile-mdm/android-enterprise-mam.md) | Personally-Owned Work Profile vs. Fully Managed, Android Compliance, App Protection Policies, Conditional Access without MDM enrollment | Planned |
+| [Mobile Incident Playbooks](docs/01-mobile-mdm/mobile-incident-playbooks.md) | APNs/ABM renewal hygiene, Selective Wipe vs. Retire behavior, Conditional Access sign-in log diagnosis | Planned |
+
 
 ### Track 2: Windows & Hybrid Endpoint Engineering
 | Project | Scope | Status |
