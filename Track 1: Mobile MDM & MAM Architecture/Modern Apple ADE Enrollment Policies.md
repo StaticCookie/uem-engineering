@@ -52,4 +52,6 @@ Replaced legacy Apple ADE **Enrollment profiles** (now frozen) with Intune's mod
 - **Monitor ETG drift:** Periodically check `Devices → Monitor → Enrollment time grouping failures` to catch silent group-assignment failures.
 
 ## Evidence
-- <img width="589" height="242" alt="Screenshot 2026-12-07 at 1 35 56 pm" src="https://github.com/user-attachments/assets/d97afa56-b335-48b3-aa91-80c25b076c66" /> 
+- <img width="589" height="242" alt="Screenshot 2026-12-07 at 1 35 56 pm" src="https://github.com/user-attachments/assets/d97afa56-b335-48b3-aa91-80c25b076c66" />
+- <img width="589" height="242" alt="image" src="https://github.com/user-attachments/assets/57b2092c-8226-493a-8ada-c4474789c5b5" />
+
