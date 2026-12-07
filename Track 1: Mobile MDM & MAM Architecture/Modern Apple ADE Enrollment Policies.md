@@ -1,1 +1,45 @@
+# Modern Apple ADE **Enrollment Policies** (Intune 2606+)
 
+## What & Why
+Replaced legacy Apple ADE **Enrollment profiles** (now frozen) with Intune's modern **Enrollment policies** framework to support newer Setup Assistant screens, instant Day-0 group targeting via **Enrollment Time Grouping (ETG)**, and **Just-in-Time (JIT) registration** without relying on automatic Company Portal delivery.
+
+## Configuration
+
+### 1. Prerequisites & Supporting Config
+| Component | Portal Path | Configured Value | Why |
+| --- | --- | --- | --- |
+| **Apple Integration** | `Tenant administration` / `Enrollment program tokens` | Active APNs Push Cert + synced ABM/ASM `.p7m` token | Required for Apple ADE sync |
+| **Platform Restrictions** | `Devices → Device onboarding → Enrollment → Device platform restriction` | Target Apple platform: **Allow**<br>Personally owned: **Block** | Blocking the whole platform breaks corporate ADE with `Invalid Profile` |
+| **ETG Security Group** | `Entra ID → Groups` | Name: `<e.g., SG-Devices-iOS-ADE-Corp>`<br>Type: **Security (Assigned)**<br>Owner: **`Intune Provisioning Client`** | Static group required for instant Day-0 ETG assignment |
+| **Token Scope Tags** *(tvOS / visionOS only)* | `Enrollment program tokens → [Token]` | Apply required Scope Tags *before* creating policy | Later token Scope Tag edits do not retroactively update existing policies |
+
+### 2. Enrollment Policy Settings
+**Path:** `Enrollment program tokens → [Token] → Enrollment policies`
+
+#### Default Enrollment Policy
+| Setting | Configured Value | Why |
+| --- | --- | --- |
+| **Policy Name** | `ADE-iOS-Corp-Standard` | Standard naming convention |
+| **Description** | `iOS ADE Enrollment Policy for Standard Corporate Devices.`<br>`Automatic assignment group: Devices-iOS-ADE-Corp`<br>`Device name template: <CORP-IOS-{{SERIAL}}>` | N/A |
+| **Platform** | `iOS/iPadOS` | Target ADE fleet |
+| **User Affinity** | Enroll with User Affinity | Links corporate device to Entra user identity |
+| **Authentication Method** | Setup Assistant with modern authentication | Company Portal is no longer auto-delivered; removes legacy auth dependency |
+| **Enrollment Time Grouping** | `Devices-iOS-ADE-Corp` | Adds device automatically to a static group during enrollment to avoid dynamic group lag |
+| **Default Token Policy** | **Enabled** (set as default on token) | Prevents immediate Setup Assistant failure on newly synced, unassigned devices, Needs to be completed outside the setup |
+| **Device Naming Template** | `<CORP-IOS-{{SERIAL}}>` | Standard device inventory naming |
+| **Department** | 'Brentco' | Adds a Department for device enrollment (field is required)|
+| **Department Phone** | | Adds a support number for the department (field is required)|
+| **Setup Assistant Screens** | Hide non-corporate consumer panes *(incl. Apple Intelligence / Action Button as needed)* | Streamlines zero-touch onboarding |
+
+#### Kiosk Enrollment Policy
+| Setting | Configured Value | Why |
+| --- | --- | --- |
+
+## Gotchas & Operational Notes
+- **Invalid Profile error:** Never block the entire Apple platform in Device Platform Restrictions—only block *personally owned* enrollments.
+- **No retroactive changes:** Enrollment policies only evaluate during Setup Assistant. Roll them out to unactivated stock, spares, and wiped/reprovisioned devices.
+- **Keep legacy profiles for active stock:** Do not delete legacy Enrollment Profiles still tied to active devices, or device-name enforcement stops for those devices until they are wiped or retired.
+- **Monitor ETG drift:** Periodically check `Devices → Monitor → Enrollment time grouping failures` to catch silent group-assignment failures.
+
+## Evidence
+- <img width="589" height="242" alt="Screenshot 2026-12-07 at 1 35 56 pm" src="https://github.com/user-attachments/assets/d97afa56-b335-48b3-aa91-80c25b076c66" /> 
