@@ -40,7 +40,7 @@ Rather than step-by-step portal screenshots, every project in this repository do
 
 ---
 
-## Lab Architecture
+## Personal Home Lab Architecture
 
 All configurations are built and verified across a hybrid cloud and bare-metal home lab:
 
