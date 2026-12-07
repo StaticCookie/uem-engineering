@@ -15,7 +15,7 @@ Rather than step-by-step portal screenshots, every project in this repository do
 ### Track 1: Mobile MDM & MAM Architecture
 | Project | Scope | Status |
 | --- | --- | --- |
-| [Modern Apple ADE Enrollment Policies](docs/01-mobile-mdm/apple-ade-enrollment-policies.md) | Intune 2606+ Enrollment Policies vs. legacy Profiles, Enrollment Time Grouping (ETG), Just-in-Time (JIT) registration, Platform Restrictions, default token policies | Planned |
+| [Modern Apple ADE Enrollment Policies](docs/01-mobile-mdm/apple-ade-enrollment-policies.md) | Intune 2606+ Enrollment Policies vs. legacy Profiles, Enrollment Time Grouping (ETG), Just-in-Time (JIT) registration, Platform Restrictions, default token policies | WIP |
 | [Android Enterprise & BYOD MAM](docs/01-mobile-mdm/android-enterprise-mam.md) | Personally-Owned Work Profile vs. Fully Managed, iOS/Android App Protection Policies, Conditional Access without MDM enrollment | Planned |
 | [Mobile Incident Playbooks](docs/01-mobile-mdm/mobile-incident-playbooks.md) | APNs renewal hygiene, Selective Wipe vs. Retire behavior, Conditional Access sign-in log diagnosis | Planned |
 
