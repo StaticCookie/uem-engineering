@@ -51,7 +51,7 @@ Replaced legacy Apple ADE **Enrollment profiles** (now frozen) with Intune's mod
 - **Keep legacy profiles for active stock:** Do not delete legacy Enrollment Profiles still tied to active devices, or device-name enforcement stops for those devices until they are wiped or retired.
 - **Monitor ETG drift:** Periodically check `Devices → Monitor → Enrollment time grouping failures` to catch silent group-assignment failures.
 
-Process for devices assigned legacy profiles: [Link](https://github.com/StaticCookie/uem-engineering/blob/051f8690e45f1a48120c480afbb83b81a2a74f4c/Track%201%3A%20Mobile%20MDM%20%26%20MAM%20Architecture/artifacts/powershell/Migrate-AppleADEAssignments.ps1)
+Process for devices assigned legacy profiles: [Link](https://github.com/StaticCookie/uem-engineering/blob/051f8690e45f1a48120c480afbb83b81a2a74f4c/Track%201%3A%20Mobile%20MDM%20%26%20MAM%20Architecture/artifacts/powershell/Migrate-AppleADEAssignments.ps1)<br>
 Microsoft documentation [Link](https://learn.microsoft.com/en-us/intune/device-enrollment/apple/setup-automated-ios)
 
 
