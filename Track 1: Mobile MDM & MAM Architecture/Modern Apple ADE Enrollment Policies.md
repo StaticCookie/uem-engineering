@@ -19,21 +19,31 @@ Replaced legacy Apple ADE **Enrollment profiles** (now frozen) with Intune's mod
 #### Default Enrollment Policy
 | Setting | Configured Value | Why |
 | --- | --- | --- |
-| **Policy Name** | `ADE-iOS-Corp-Standard` | Standard naming convention |
-| **Description** | `iOS ADE Enrollment Policy for Standard Corporate Devices.`<br>`Automatic assignment group: Devices-iOS-ADE-Corp`<br>`Device name template: <CORP-IOS-{{SERIAL}}>` | N/A |
 | **Platform** | `iOS/iPadOS` | Target ADE fleet |
+| **Policy Name** | `ADE-iOS-Corp-Standard` | Standard naming convention |
+| **Description** | `iOS ADE Enrollment Policy for Standard Corporate Devices.`<br>`Automatic assignment group: Devices-iOS-ADE-Corp`<br>`Device name template: CORP-IOS-{{SERIAL}}` | N/A |
+| **Enrollment Time Grouping** | `Devices-iOS-ADE-Corp` | Adds device automatically to a static group during enrollment to avoid dynamic group lag |
 | **User Affinity** | Enroll with User Affinity | Links corporate device to Entra user identity |
 | **Authentication Method** | Setup Assistant with modern authentication | Company Portal is no longer auto-delivered; removes legacy auth dependency |
-| **Enrollment Time Grouping** | `Devices-iOS-ADE-Corp` | Adds device automatically to a static group during enrollment to avoid dynamic group lag |
 | **Default Token Policy** | **Enabled** (set as default on token) | Prevents immediate Setup Assistant failure on newly synced, unassigned devices, Needs to be completed outside the setup |
-| **Device Naming Template** | `<CORP-IOS-{{SERIAL}}>` | Standard device inventory naming |
-| **Department** | 'Brentco' | Adds a Department for device enrollment (field is required)|
-| **Department Phone** | | Adds a support number for the department (field is required)|
+| **Device Naming Template** | `CORP-IOS-{{SERIAL}}` | Standard device inventory naming |
+| **Department** | `Brentco` | Adds a Department for device enrollment (field is required)|
+| **Department Phone** | `+61 1234 5678` | Adds a support number for the department (field is required)|
 | **Setup Assistant Screens** | Hide non-corporate consumer panes *(incl. Apple Intelligence / Action Button as needed)* | Streamlines zero-touch onboarding |
 
 #### Kiosk Enrollment Policy
 | Setting | Configured Value | Why |
 | --- | --- | --- |
+| **Platform** | `iOS/iPadOS` | Target ADE fleet |
+| **Policy Name** | `ADE-iOS-Kiosk-Standard` | Standard naming convention |
+| **Description** | `iOS ADE Enrollment Policy for Kiosk Devices.`<br>`Automatic assignment group: Devices-iOS-ADE-Kiosk`<br>`Device name template: <KIOSK-IOS-{{SERIAL}}>` | N/A |
+| **User Affinity** | Enroll without User Affinity |Sets up Device without need for a licensed user account, perfect for shared devices. |
+| **Enrollment Time Grouping** | `Devices-iOS-ADE-Kiosk` | Adds device automatically to a static group during enrollment to avoid dynamic group lag |
+| **Device Naming Template** | `KIOSK-IOS-{{SERIAL}}` | Standard device inventory naming |
+| **Department** | `Brentco` | Adds a Department for device enrollment (field is required)|
+| **Department Phone** | `+61 1234 5678` | Adds a support number for the department (field is required)|
+| **Setup Assistant Screens** | Hide non-corporate consumer panes *(incl. Apple Intelligence / Action Button as needed)* | Streamlines zero-touch onboarding |
+
 
 ## Gotchas & Operational Notes
 - **Invalid Profile error:** Never block the entire Apple platform in Device Platform Restrictions—only block *personally owned* enrollments.
