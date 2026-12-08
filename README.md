@@ -15,6 +15,7 @@ Rather than step-by-step portal screenshots, every project in this repository do
 ### Track 1: Mobile MDM & MAM Architecture
 | Project | Scope | Status |
 | --- | --- | --- |
+| [Apple Token setup & Configuration](docs/01-mobile-mdm/apple-token-setup.md) | Configuring apple tokens such as APNS, VPP & ADE, each token is necessary for Supervised device management.| Planned |
 | [Modern Apple ADE Enrollment Policies](docs/01-mobile-mdm/apple-ade-enrollment-policies.md) | Intune 2606+ Enrollment Policies vs. legacy Profiles, Enrollment Time Grouping (ETG), Platform Restrictions, default token policies, bulk Graph reassignment script (`Migrate-AppleADEAssignments.ps1`) | Complete |
 | [iOS/iPadOS Configuration, DDM & JIT Registration](docs/01-mobile-mdm/ios-config-ddm-jit.md) | Declarative Device Management (DDM) software updates, Passcode & App Settings, Settings Catalog baselines, Entra SSO app extension for Just-in-Time (JIT) registration | Complete |
 | [iOS/iPadOS Compliance & App Protection (MAM)](docs/01-mobile-mdm/ios-compliance-and-mam.md) | iOS Compliance Policies & JIT remediation, App Protection Policies (DLP/Conditional Launch), App Configuration, Conditional Access (Compliant vs. BYOD MAM) | Planned |
