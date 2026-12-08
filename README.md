@@ -17,10 +17,12 @@ Rather than step-by-step portal screenshots, every project in this repository do
 | --- | --- | --- |
 | [Apple Token setup & Configuration](docs/01-mobile-mdm/apple-token-setup.md) | Configuring apple tokens such as APNS, VPP & ADE, each token is necessary for Supervised device management.| Complete |
 | [Modern Apple ADE Enrollment Policies](docs/01-mobile-mdm/apple-ade-enrollment-policies.md) | Intune 2606+ Enrollment Policies vs. legacy Profiles, Enrollment Time Grouping (ETG), Platform Restrictions, default token policies, bulk Graph reassignment script (`Migrate-AppleADEAssignments.ps1`) | Complete |
-| [iOS/iPadOS Configuration, DDM & JIT Registration](docs/01-mobile-mdm/ios-config-ddm-jit.md) | Declarative Device Management (DDM) software updates, Passcode & App Settings, Settings Catalog baselines, Entra SSO app extension for Just-in-Time (JIT) registration | Complete |
-| [iOS/iPadOS Compliance & App Protection (MAM)](docs/01-mobile-mdm/ios-compliance-and-mam.md) | iOS Compliance Policies & JIT remediation, App Protection Policies (DLP/Conditional Launch), App Configuration, Conditional Access (Compliant vs. BYOD MAM) | Planned |
-| [Android Enterprise & BYOD MAM](docs/01-mobile-mdm/android-enterprise-mam.md) | Personally-Owned Work Profile vs. Fully Managed, Android Compliance, App Protection Policies, Conditional Access without MDM enrollment | Planned |
-| [Mobile Incident Playbooks](docs/01-mobile-mdm/mobile-incident-playbooks.md) | APNs/ABM renewal hygiene, Selective Wipe vs. Retire behavior, Conditional Access sign-in log diagnosis | Planned |
+| [iOS/iPadOS Configuration, DDM & JIT Registration](docs/01-mobile-mdm/ios-config-ddm-jit.md) | Declarative Device Management (DDM) software updates, Passcode & AI/Siri policies, OS-level DLP, Entra SSO app extension for Just-in-Time (JIT) registration | Complete |
+| [iOS/iPadOS Device Compliance & JIT Remediation](docs/01-mobile-mdm/ios-device-compliance.md) | Compliance policies, staged Actions for Noncompliance, Conditional Access (Compliant Device), and in-app JIT compliance remediation | Planned |
+| [Mobile App Protection Policies (MAM)](docs/01-mobile-mdm/mobile-app-protection-mam.md) | iOS/Android App Protection (DLP, app PIN, Conditional Launch), Selective Wipe, and BYOD Conditional Access without MDM enrollment | Planned |
+| [Mobile App Configuration Policies (ACP)](docs/01-mobile-mdm/mobile-app-configuration.md) | Managed Devices (MDM) vs. Managed Apps (MAM) channels, Outlook/Teams/Edge account lockdowns, `IntuneMAMUPN` targeting | Planned |
+| [Android Enterprise Enrollment & Compliance](docs/01-mobile-mdm/android-enterprise.md) | Managed Google Play integration, Personally-Owned Work Profile vs. Fully Managed, Android Compliance & baseline configuration | Planned |
+| [Mobile Incident Playbooks](docs/01-mobile-mdm/mobile-incident-playbooks.md) | APNs/ABM break-fix recovery, Selective Wipe vs. Retire behavior, Conditional Access sign-in log diagnosis | Planned |
 
 
 ### Track 2: Windows & Hybrid Endpoint Engineering
