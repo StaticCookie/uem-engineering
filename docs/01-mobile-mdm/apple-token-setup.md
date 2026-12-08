@@ -44,13 +44,12 @@ Establishes the three foundational trust integrations between Apple Business Man
 
 ---
 
-## Gotchas & Troubleshooting
+## Common Issues & Troubleshooting
 - **APNs wrong Apple Account / UID mismatch:** Always click **Renew** (never *Create a Certificate*) in the Apple Push Certificates Portal under the **exact same Apple Account**. Verify the certificate's unique `Topic` GUID on an enrolled iPhone under `Settings → General → VPN & Device Management → Management Profile → More Details` before renewing if multiple certs exist.
 - **VPP single-MDM rule:** Uploading the same `.vpptoken` into two MDM tenants breaks app sync on the first tenant. Always create a separate **Location** inside ABM for lab/dev tenants.
 - **ABM initial device sync delay:** Automatic sync between ABM and Intune can take up to 12 hours—run a manual sync under `Enrollment program tokens → [Token] → Devices → Sync` after assigning serials in ABM.
 - **ADE Default Policy guardrail:** Never leave an active ADE token without a Default Policy assigned, or newly purchased devices will fail immediately during Setup Assistant before an admin manually assigns them.
 - **ABM Terms & Conditions lock:** When Apple updates ABM Terms & Conditions, ADE and VPP token sync silently stops until an ABM Administrator signs into ABM and accepts the updated terms.
 
-## Proof *(Optional)*
-- *(Drop 1–2 tightly cropped, redacted screenshots showing **Active** status and 365-day expiry dates for APNs, ADE, and VPP—blur Apple Accounts, Organization names, and token/topic UIDs.)*
+## Evidence
 
