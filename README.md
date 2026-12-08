@@ -16,7 +16,7 @@ Rather than step-by-step portal screenshots, every project in this repository do
 | Project | Scope | Status |
 | --- | --- | --- |
 | [Apple Token setup & Configuration](docs/01-mobile-mdm/apple-token-setup.md) | Configuring apple tokens such as APNS, VPP & ADE, each token is necessary for Supervised device management.| Complete |
-| [Modern Apple ADE Enrollment Policies](docs/01-mobile-mdm/apple-ade-enrollment-policies.md) | Intune 2606+ Enrollment Policies vs. legacy Profiles, Enrollment Time Grouping (ETG), Platform Restrictions, default token policies, bulk Graph reassignment script (`Migrate-AppleADEAssignments.ps1`) | Complete |
+| [Modern Apple ADE Enrollment Policies](docs/01-mobile-mdm/apple-ade-enrollment-policies.md) | Intune 2606+ Enrollment Policies, Enrollment Time Grouping (ETG), Platform Restrictions, default token policies, bulk Graph reassignment script (`Migrate-AppleADEAssignments.ps1`) | Complete |
 | [iOS/iPadOS Configuration, DDM & JIT Registration](docs/01-mobile-mdm/ios-config-ddm-jit.md) | Declarative Device Management (DDM) software updates, Passcode & AI/Siri policies, OS-level DLP, Entra SSO app extension for Just-in-Time (JIT) registration | Complete |
 | [iOS/iPadOS Device Compliance & JIT Remediation](docs/01-mobile-mdm/ios-device-compliance.md) | Compliance policies, staged Actions for Noncompliance, Conditional Access (Compliant Device), and in-app JIT compliance remediation | Planned |
 | [Mobile App Protection Policies (MAM)](docs/01-mobile-mdm/mobile-app-protection-mam.md) | iOS/Android App Protection (DLP, app PIN, Conditional Launch), Selective Wipe, and BYOD Conditional Access without MDM enrollment | Planned |
