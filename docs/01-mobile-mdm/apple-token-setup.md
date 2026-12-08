@@ -20,7 +20,6 @@ Establishes the three foundational trust integrations between Apple Business Man
 | Setting | Configured Value | Why |
 | --- | --- | --- |
 | **CSR / Signed Cert** | Intune `.csr` → Apple Push Certificates Portal `.pem` | Establishes trusted APNs push channel for iOS/iPadOS and macOS |
-| **Renewal Tracking** | Calendar / Graph alert at **60 / 30 / 14 days** | Prevents silent management loss past the 30-day grace window |
 
 ### 2. ABM Enrollment Program Token (ADE)
 **Path:** `Devices → Device onboarding → Enrollment → Apple mobile → Enrollment program tokens`
