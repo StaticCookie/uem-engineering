@@ -14,16 +14,32 @@ Rather than step-by-step portal screenshots, every project in this repository do
 ## Project Index
 
 ### Track 1: Mobile MDM & MAM Architecture
+
+#### Apple (iOS / iPadOS)
 | Project | Scope | Status |
 | --- | --- | --- |
 | [Apple Token setup & Configuration](docs/01-mobile-mdm/apple-token-setup.md) | Configuring apple tokens such as APNS, VPP & ADE, each token is necessary for Supervised device management.| Complete |
 | [Modern Apple ADE Enrollment Policies](docs/01-mobile-mdm/apple-ade-enrollment-policies.md) | Intune 2606+ Enrollment Policies, Enrollment Time Grouping (ETG), Platform Restrictions, default token policies, bulk Graph reassignment script (`Migrate-AppleADEAssignments.ps1`) | Complete |
-| [iOS/iPadOS Configuration, DDM & JIT Registration](docs/01-mobile-mdm/ios-config-ddm-jit.md) | Declarative Device Management (DDM) software updates, Passcode & AI/Siri policies, OS-level DLP, Entra SSO app extension for Just-in-Time (JIT) registration | Complete |
-| [iOS/iPadOS Device Compliance & Conditional Access](docs/01-mobile-mdm/ios-device-compliance.md) | Compliance policies, staged Actions for Noncompliance, Conditional Access (Compliant Device), and in-app JIT compliance remediation | Complete |
-| [Mobile App Protection Policies (MAM)](docs/01-mobile-mdm/mobile-app-protection-mam.md) | iOS/Android App Protection (DLP, app PIN, Conditional Launch), Selective Wipe, and BYOD Conditional Access without MDM enrollment | Planned |
-| [Mobile App Configuration Policies (ACP)](docs/01-mobile-mdm/mobile-app-configuration.md) | Managed Devices (MDM) vs. Managed Apps (MAM) channels, Outlook/Teams/Edge account lockdowns, `IntuneMAMUPN` targeting | Planned |
-| [Android Enterprise Enrollment & Compliance](docs/01-mobile-mdm/android-enterprise.md) | Managed Google Play integration, Personally-Owned Work Profile vs. Fully Managed, Android Compliance & baseline configuration | Planned |
-| [Mobile Incident Playbooks](docs/01-mobile-mdm/mobile-incident-playbooks.md) | APNs/ABM break-fix recovery, Selective Wipe vs. Retire behavior, Conditional Access sign-in log diagnosis | Planned |
+| [iOS/iPadOS Configuration, DDM & JIT Registration (CFG)(DDM)](docs/01-mobile-mdm/ios-config-ddm-jit.md) | Declarative Device Management (DDM) software updates, Passcode & AI/Siri policies, OS-level DLP, Entra SSO app extension for Just-in-Time (JIT) registration | Complete |
+| [iOS/iPadOS Device Compliance & Conditional Access (CA)](docs/01-mobile-mdm/ios-device-compliance.md) | Compliance policies, staged Actions for Noncompliance, Conditional Access (Compliant Device), and in-app JIT compliance | Complete |
+| [iOS/iPadOS App Protection Policies (MAM)](docs/01-mobile-mdm/ios-app-protection-mam.md) | iOS Data Protection (DLP, Apple Intelligence SDK controls), Face ID/PIN, Conditional Launch (jailbreak/min iOS), Selective Wipe, and BYOD Conditional Access | Planned |
+| [iOS/iPadOS App Configuration Policies (ACP)](docs/01-mobile-mdm/ios-app-configuration.md) | Managed Devices (MDM channel, `IntuneMAMUPN`) vs. Managed Apps (MAM channel) for Outlook, Teams, and Edge org-account lockdowns | Planned |
+
+#### Android Enterprise
+| Project | Scope | Status |
+| --- | --- | --- |
+| [Android Enterprise Binding & Zero-Touch Setup](docs/01-mobile-mdm/android-mgp-and-zero-touch.md) | Managed Google Play (Entra-linked binding), Android Zero-Touch Enrollment (ZTE) & Samsung KME integration, Managed Google Play app publishing | Planned |
+| [Android Enterprise Enrollment Policies & ETG](docs/01-mobile-mdm/android-enrollment-policies.md) | COBO, COPE, Dedicated, and BYOD Work Profile (AMAPI), Enrollment Time Grouping (ETG), Naming Templates, Platform Restrictions | Planned |
+| [Android Configuration, Updates (CFG)](docs/01-mobile-mdm/android-config-updates-ai-dlp.md) | Android Settings Catalog & OEMConfig: Managed System Updates, Passcode, AI controls (Circle to Search, Gemini Nano/AICore, OEM AI), OS-level DLP, Authenticator SSO | Planned |
+| [Android Device Compliance & Conditional Access (CA)](docs/01-mobile-mdm/android-device-compliance.md) | Play Integrity API (Basic/Device/Strong), Minimum Security Patch Level, staged Actions for Noncompliance, Entra Conditional Access (Compliant Device) | Planned |
+| [Android App Protection Policies (MAM)](docs/01-mobile-mdm/android-app-protection-mam.md) | Android Data Protection (screen capture/Google Assistant blocks, DLP), Company Portal broker, Conditional Launch (root/Play Integrity/patch floor), Selective Wipe, BYOD CA | Planned |
+| [Android App Configuration Policies (ACP)](docs/01-mobile-mdm/android-app-configuration.md) | Managed Devices (Managed Google Play Managed Configurations) vs. Managed Apps (MAM channel) for Outlook, Teams, and Edge org-account lockdowns | Planned |
+
+#### Mobile Operations
+| Project | Scope | Status |
+| --- | --- | --- |
+| [Mobile Incident Playbooks](docs/01-mobile-mdm/mobile-incident-playbooks.md) | APNS/ABM & Managed Google Play break-fix recovery, Selective Wipe vs. Retire behavior, Conditional Access sign-in log diagnosis | Planned |
+
 
 
 ### Track 2: Windows & Hybrid Endpoint Engineering
