@@ -1,6 +1,6 @@
 # uem-engineering
 
-Created by: Brent Cook
+Created by: Brent Cook <br>
 This Repo is primarily used as a personal repo for myself to document my best practice approaches with my experiences in the Endpoint management space. Everything documented in this Github has been created in my own personal labs and does not have any sensitive data recorded. The repo will continue to expand as i build it, currently i have placeholders for planned projects to be completed in my UEM lab, but have full intention of creating them in my lab and documenting them here. There are elements of AI used within this project for initial layouts and templates however the use is purely for the repos structure.
 
 Rather than step-by-step portal screenshots, every project in this repository documents:
