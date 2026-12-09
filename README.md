@@ -1,12 +1,13 @@
 # uem-engineering
 
-Production-minded Unified Endpoint Management (UEM) architecture, automation, and operational runbooks spanning **Microsoft Intune**, **Microsoft Entra ID**, **Windows**, **macOS**, **iOS/iPadOS**, and **Android Enterprise**.
+Created by: Brent Cook
+This Repo is primarily used as a personal repo for myself to document my best practice approaches with my experiences in the Endpoint management space. Everything documented in this Github has been created in my own personal labs and does not have any sensitive data recorded. The repo will continue to expand as i build it, currently i have placeholders for planned projects to be completed in my UEM lab, but have full intention of creating them in my lab and documenting them here. There are elements of AI used within this project for initial layouts and templates however the use is purely for the repos structure.
 
 Rather than step-by-step portal screenshots, every project in this repository documents:
 - **Architecture & Design Decisions** (why a pattern was chosen over alternatives)
-- **Exported Artifacts** (sanitized JSON policies, PowerShell/shell scripts, and detection logic)
+- **Exported Artifacts** (screenshots, sanitized JSON policies, PowerShell/shell scripts, and detection logic)
 - **Validation Evidence** (observable sign-in logs, compliance flips, and endpoint outputs)
-- **Troubleshooting Logs** (real and intentional failures, log paths, and root-cause fixes)
+- **Troubleshooting Logs** (real and intentional failures, log paths, and root-cause fixes, examples i have seen in day to day work)
 
 ---
 
