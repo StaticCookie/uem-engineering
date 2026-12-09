@@ -11,7 +11,7 @@ Rather than step-by-step portal screenshots, every project in this repository do
 
 ---
 
-## Engineering Tracks & Project Index
+## Project Index
 
 ### Track 1: Mobile MDM & MAM Architecture
 | Project | Scope | Status |
