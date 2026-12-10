@@ -135,4 +135,4 @@ The builds in this repository map directly to enterprise endpoint and identity e
 
 ## Security & Sanitization Notice
 
-All scripts, JSON exports, logs, and screenshots in this repository are sanitized prior to publication. Tenant IDs, Subscription IDs, App Registration Client IDs, Group Object IDs, device serial numbers, hardware hashes, and corporate domains have been replaced with placeholder values (e.g., `00000000-0000-0000-0000-000000000000` and `contoso.com`).
+All scripts, JSON exports, logs, and screenshots in this repository are sanitized prior to publication. Tenant IDs, Subscription IDs, App Registration Client IDs, Group Object IDs, device serial numbers, hardware hashes, and corporate domains have been replaced with placeholder values (e.g., `00000000-0000-0000-0000-000000000000` and `contoso.com`). Everything is built in personal non-proprietary environments. 
