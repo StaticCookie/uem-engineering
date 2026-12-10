@@ -65,7 +65,7 @@ Rather than step-by-step portal screenshots, every project in this repository do
 
 ## Personal Home Lab Architecture
 
-All configurations are built and verified across a hybrid cloud and bare-metal home lab:
+The lab has not been built yet but the intended structure is documented below. This Lab structure will be beneficial for testing Windows and linux devices within this project:
 
 ```mermaid
 flowchart TB
