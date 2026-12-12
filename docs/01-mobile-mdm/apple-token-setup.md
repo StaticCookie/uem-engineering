@@ -41,6 +41,8 @@ Establishes the three foundational trust integrations between Apple Business Man
 | **Automatic App Updates** | `Yes` | Keeps VPP-deployed apps patched silently without user prompts |
 | **Grant Permission (Data Share)** | `Yes` | Required for Intune to sync licenses with Apple |
 
+<br> Note: A new update recently came out for DDM VPP tokens, VPP apps deployed via this cannot receive app configuration but do have other minor enhancements. This is will receive its own writeup in another page.
+
 ---
 
 ## Common Issues & Troubleshooting
