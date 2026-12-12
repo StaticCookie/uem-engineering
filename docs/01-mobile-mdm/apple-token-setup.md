@@ -6,31 +6,31 @@ Establishes the three foundational trust integrations between Apple Business Man
 ### Token Architecture Overview
 | Component | File Exchange | Intune Portal Path | Renewal Cycle |
 | --- | --- | --- | --- |
-| **Apple MDM Push Certificate (APNs)** | `.csr` → `.pem` | `Devices → Device onboarding → Enrollment → Apple → Apple MDM Push Certificate` | Every **365 days** *(30-day grace)* |
-| **Enrollment Program Token (ADE)** | `.pem` → `.p7m` | `Devices → Device onboarding → Enrollment → Apple mobile → Enrollment program tokens` | Every **365 days** |
-| **Apps and Books Token (VPP)** | `.vpptoken` | `Tenant administration → Connectors and tokens → Apple VPP tokens` | Every **365 days** |
+| **Apple MDM Push Certificate (APNs)** | `.csr` > `.pem` | `Devices > Device onboarding > Enrollment > Apple > Apple MDM Push Certificate` | Every **365 days** *(30-day grace)* |
+| **Enrollment Program Token (ADE)** | `.pem` > `.p7m` | `Devices > Device onboarding > Enrollment > Apple mobile > Enrollment program tokens` | Every **365 days** |
+| **Apps and Books Token (VPP)** | `.vpptoken` | `Tenant administration > Connectors and tokens > Apple VPP tokens` | Every **365 days** |
 
 ---
 
 ## Configuration
 
 ### 1. Apple MDM Push Certificate (APNs)
-**Path:** `Devices → Device onboarding → Enrollment → Apple → Apple MDM Push Certificate`
+**Path:** `Devices > Device onboarding > Enrollment > Apple > Apple MDM Push Certificate`
 
 | Setting | Configured Value | Why |
 | --- | --- | --- |
-| **CSR / Signed Cert** | Intune `.csr` → Apple Push Certificates Portal `.pem` | Establishes trusted APNs push channel for iOS/iPadOS and macOS |
+| **CSR / Signed Cert** | Intune `.csr` > Apple Push Certificates Portal `.pem` | Establishes trusted APNs push channel for iOS/iPadOS and macOS |
 
 ### 2. ABM Enrollment Program Token (ADE)
-**Path:** `Devices → Device onboarding → Enrollment → Apple mobile → Enrollment program tokens`
+**Path:** `Devices > Device onboarding > Enrollment > Apple mobile > Enrollment program tokens`
 
 | Setting | Configured Value | Why |
 | --- | --- | --- |
-| **Public Key / Server Token** | Intune `.pem` → ABM `.p7m` | Authenticates corporate serial sync for zero-touch Supervised onboarding |
+| **Public Key / Server Token** | Intune `.pem` > ABM `.p7m` | Authenticates corporate serial sync for zero-touch Supervised onboarding |
 | **Default Enrollment Policy** | `ADE-iOS-Corp-Standard` | Prevents immediate Setup Assistant failure on newly synced, unassigned serials |
 
 ### 3. Apple VPP / Apps and Books Token
-**Path:** `Tenant administration → Connectors and tokens → Apple VPP tokens`
+**Path:** `Tenant administration > Connectors and tokens > Apple VPP tokens`
 
 | Setting | Configured Value | Why |
 | --- | --- | --- |
@@ -44,9 +44,9 @@ Establishes the three foundational trust integrations between Apple Business Man
 ---
 
 ## Common Issues & Troubleshooting
-- **APNs wrong Apple Account / UID mismatch:** Always click **Renew** (never *Create a Certificate*) in the Apple Push Certificates Portal under the **exact same Apple Account**. Verify the certificate's unique `Topic` GUID on an enrolled iPhone under `Settings → General → VPN & Device Management → Management Profile → More Details` before renewing if multiple certs exist.
+- **APNs wrong Apple Account / UID mismatch:** Always click **Renew** (never *Create a Certificate*) in the Apple Push Certificates Portal under the **exact same Apple Account**. Verify the certificate's unique `Topic` GUID on an enrolled iPhone under `Settings > General > VPN & Device Management > Management Profile > More Details` before renewing if multiple certs exist.
 - **VPP single-MDM rule:** Uploading the same `.vpptoken` into two MDM tenants breaks app sync on the first tenant. Always create a separate **Location** inside ABM for lab/dev tenants.
-- **ABM initial device sync delay:** Automatic sync between ABM and Intune can take up to 12 hours—run a manual sync under `Enrollment program tokens → [Token] → Devices → Sync` after assigning serials in ABM.
+- **ABM initial device sync delay:** Automatic sync between ABM and Intune can take up to 12 hours—run a manual sync under `Enrollment program tokens > [Token] > Devices > Sync` after assigning serials in ABM.
 - **ADE Default Policy guardrail:** Never leave an active ADE token without a Default Policy assigned, or newly purchased devices will fail immediately during Setup Assistant before an admin manually assigns them.
 - **ABM Terms & Conditions lock:** When Apple updates ABM Terms & Conditions, ADE and VPP token sync silently stops until an ABM Administrator signs into ABM and accepts the updated terms.
 
