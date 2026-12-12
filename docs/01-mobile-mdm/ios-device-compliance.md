@@ -22,7 +22,7 @@ Connects Intune device posture directly to Microsoft Entra ID Zero Trust access 
 | Category | Setting | Configured Value | Why |
 | --- | --- | --- | --- |
 | **Device Health** | **Jailbroken devices** | `Block` | Immediately flags compromised/jailbroken endpoints |
-| **Device Properties** | **Minimum OS version** | `26` | Enforces supported security patch floor aligned with DDM update policy |
+| **Device Properties** | **Minimum OS version** | `26` | Enforces supported security patch floor aligned with DDM update policy, DDM handles minor device updates.|
 | **System Security** | **Require a password to unlock mobile devices** | `Require` | Confirms device encryption is active *(detailed passcode rules stay in `DDM-iOS-Corp-Passcode` to avoid conflicts)* |
 | **Device Security** | **Defender for Endpoint machine risk score** | `Low` | Optional threat-based compliance if MDE mobile is onboarded |
 | **Actions for Noncompliance** | **Mark device noncompliant** | `Immediately` | Triggers Conditional Access enforcement cleanly after grace window |
