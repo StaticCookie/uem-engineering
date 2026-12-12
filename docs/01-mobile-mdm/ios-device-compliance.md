@@ -37,7 +37,7 @@ Connects Intune device posture directly to Microsoft Entra ID Zero Trust access 
 | **Users (Exclude)** | `Exclude_CA` | Prevents administrative tenant lockout, Can assign Super Admin groups as child |
 | **Target resources** | `Office 365` | Protects Exchange Online, SharePoint, and Teams without breaking enrollment flows |
 | **Conditions -> Device platforms** | Include: `iOS` | Isolates mobile compliance enforcement from Windows/macOS rollout |
-| **Grant** | `Require device to be marked as compliant` *(+ MFA if not in separate CA policy)* | Blocks corporate M365 access whenever Intune flips device posture to Not compliant |
+| **Grant** | `Require device to be marked as compliant` | Blocks corporate M365 access whenever Intune flips device posture to Not compliant |
 | **Enable policy** | `Report-only` → `On` | Validates sign-in impact in Entra logs prior to enforcement |
 
 ---
@@ -50,4 +50,4 @@ Connects Intune device posture directly to Microsoft Entra ID Zero Trust access 
 - **Where to verify failures:** Check `Entra ID → Sign-in logs → Conditional Access tab` (confirm `Device Info` shows `Compliant = Yes/No` and `Managed = Yes`) and `Devices → iOS/iPadOS → [Device] → Device compliance` for per-setting evaluation state.
 
 ## Evidence
-TBC
+TBA
