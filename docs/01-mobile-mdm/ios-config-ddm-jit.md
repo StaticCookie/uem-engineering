@@ -11,6 +11,10 @@ Completes the modern Apple ADE corporate baseline by configuring **Just-in-Time 
 | `DDM-iOS-Corp-Passcode` | Settings catalog → DDM Passcode | Device passcode strength & wipe thresholds |
 | `DDM-iOS-Corp-AI-Siri` | Settings catalog → DDM Siri, Intelligence & External AI | Lock-screen Siri, Apple Intelligence, and third-party AI DLP |
 | `CFG-iOS-Corp-DLP` | Settings catalog → Restrictions | Remaining active OS-level data boundaries (Managed Open-In, AirDrop, iCloud) |
+| `CFG-iOS-Corp-WiFi-PSK` | Templates → Wi-Fi (`Basic`) | Zero-touch WPA2/WPA3-PSK corporate/lab wireless profile |
+| `CFG-iOS-Corp-WebFilter` | Settings catalog → Web Content Filter | Supervised built-in WebKit content filtering and domain deny list |
+| `CFG-iOS-Corp-Restrictions` | Settings catalog → Restrictions | General Supervised OS/hardware lockdowns (Erase All, USB, TLS, Diagnostics) |
+
 
 ---
 
@@ -70,6 +74,37 @@ Completes the modern Apple ADE corporate baseline by configuring **Just-in-Time 
 | **Allow Cloud Backup** *(Supervised)* | `False` | Blocks full device backups to personal iCloud |
 | **Allow Cloud Document Sync** *(Supervised)* | `False` | Blocks iCloud Drive document sync |
 | **Allow Managed Apps Cloud Sync** | `False` | Prevents Intune-managed apps from syncing data to personal iCloud |
+
+
+### 6. `CFG-iOS-Corp-WiFi-PSK` — Corporate/Lab Wi-Fi (PSK)
+**Path:** `Devices → Manage devices → Configuration → Templates → Wi-Fi`
+
+| Setting | Configured Value | Why |
+| --- | --- | --- |
+| **Wi-Fi Type** | `Basic` | Pre-shared key wireless profile for lab and onboarding networks |
+| **SSID / Network Name** | `<Lab-SSID>` *(sanitized)* | Target wireless network |
+| **Connect Automatically** | `Enable` | Auto-joins without user interaction |
+| **Security Type** | `WPA/WPA2 Personal` *(or `WPA3`)* | Standard PSK wireless encryption |
+| **Disable MAC Address Randomization** | `Enable` | Keeps device MAC consistent for DHCP and network visibility |
+
+### 7. `CFG-iOS-Corp-WebFilter` — Built-In Web Content Filtering
+**Path:** `Devices → Manage devices → Configuration → Settings catalog → Web Content Filter`
+
+| Setting | Configured Value | Why |
+| --- | --- | --- |
+| **Filter Type** | `BuiltIn` | Native iOS Supervised WebKit content filtering without a third-party VPN proxy |
+| **Auto Filter Enabled** | `True` | Automatically blocks adult and known malicious sites |
+| **Deny List URLs** | `<e.g., https://example.com>` | Explicitly blocks specified domains across Safari and WebKit browsers |
+| **Permit List URLs** | `<Optional>` | Overrides Auto Filter false positives if required |
+
+### 8. `CFG-iOS-Corp-Restrictions` — Supervised Device Restrictions
+**Path:** `Devices → Manage devices → Configuration → Settings catalog → Restrictions`
+
+| Setting | Configured Value | Why |
+| --- | --- | --- |
+| **Allow Untrusted TLS Prompt** *(Supervised)* | `False` | Stops users from manually trusting rogue or self-signed certificates |
+| **Allow Diagnostic Submission** *(Supervised)* | `False` | Blocks automatic diagnostic/analytics telemetry uploads to Apple |
+| **Allow USB Restricted Mode** | `True` | Locks Lightning/USB-C data connections after 1 hour of device lock |
 
 ---
 
