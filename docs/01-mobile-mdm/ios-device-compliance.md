@@ -13,7 +13,7 @@ Connects Intune device posture directly to Microsoft Entra ID Zero Trust access 
 | Setting | Configured Value | Why |
 | --- | --- | --- |
 | **Mark devices with no compliance policy assigned as** | `Not compliant` | Enforces Zero Trust default-deny; Intune defaults to `Compliant` out of the box |
-| **Enhanced jailbreak detection** | `Enabled` *(Optional)* | Improves jailbreak posture reporting alongside compliance rules |
+| **Enhanced jailbreak detection** | `Enabled` | Improves jailbreak posture reporting alongside compliance rules |
 | **Compliance status validity period (days)** | `30` | Marks stale/offline devices noncompliant after 30 days without check-in |
 
 ### 2. `CMP-iOS-Corp-Baseline` — iOS/iPadOS Compliance Policy
