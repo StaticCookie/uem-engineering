@@ -115,7 +115,9 @@ Completes the modern Apple ADE corporate baseline by configuring **Just-in-Time 
 - **Deprecated MDM Restrictions → DDM (iOS 26.4+ / OS 27):** Siri lock-screen and Apple Intelligence keys in legacy MDM `Restrictions` are deprecated in favor of DDM (`26.4+` supervised devices; keys like `Allow Siri AI` and `Allow Visual Intelligence` require OS 27+). For mixed fleets with older OS versions, scope a temporary legacy Restrictions profile with an Intune Assignment Filter for OS versions `< 26.4`.
 - **Modular DLP separation:** Keeping DLP isolated from Passcode ensures future user exceptions (e.g., iCloud or Siri) never weaken device passcode enforcement.
 
-## Proof *(Optional)*
+## Documentation*
+<img width="912" height="454" alt="image" src="https://github.com/user-attachments/assets/7d0f920e-6879-40ad-9577-27154bea9a27" />
+
 <img width="577" height="717" alt="image" src="https://github.com/user-attachments/assets/f29d7ca7-1193-4e93-88ac-c055d65726c6" />
 <img width="577" height="717" alt="image" src="https://github.com/user-attachments/assets/6ede2864-3e83-4000-b32d-80acd41b4fec" />
 <img width="577" height="717" alt="image" src="https://github.com/user-attachments/assets/f7120f8e-6238-4dcc-8e53-d03d10897844" />
