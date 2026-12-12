@@ -61,6 +61,16 @@ Rather than step-by-step portal screenshots, every project in this repository do
 | [Zero Trust Conditional Access & Governance](docs/04-entra-automation/zero-trust-conditional-access.md) | Cross-platform Conditional Access with device filters, cloud-only Emergency Access accounts, Entra PIM, Scoped Intune RBAC | Planned |
 | [Microsoft Graph SDK, DSC Backups & KQL](docs/04-entra-automation/graph-sdk-and-dsc-backups.md) | Least-privilege App Registrations, Graph PowerShell reporting, JSON config backups (`IntuneManagement` / `Microsoft365DSC`), KQL Device Query | Planned |
 
+### Track 5: Google Workspace Administration & Endpoint Management
+| Project | Scope | Status |
+| --- | --- | --- |
+| [Google Workspace Foundation, Identity & Security](docs/05-google-workspace/gws-identity-and-security.md) | Organizational Units (OUs), Admin RBAC, 2-Step Verification (2SV) enforcement, Groups governance, and Entra ID ↔ Google Workspace SSO/SCIM federation | Planned |
+| [Google Endpoint Management & Chrome Enterprise](docs/05-google-workspace/gws-endpoint-and-chrome.md) | Fundamental vs. Advanced Endpoint Management (iOS/Android/Windows), Chrome Enterprise Core / ChromeOS policies, and Context-Aware Access (Zero Trust) | Planned |
+| [Gmail Security, Authentication & Routing](docs/05-google-workspace/gws-gmail-security-routing.md) | SPF, DKIM, DMARC, MTA-STS, inbound/outbound routing rules, spam/phishing baselines, and email compliance rules | Planned |
+| [Google Drive Governance, DLP & Vault](docs/05-google-workspace/gws-drive-dlp-vault.md) | Shared Drives architecture, external sharing controls, Drive Data Loss Prevention (DLP) rules, and Google Vault retention, holds & eDiscovery | Planned |
+| [Google Workspace Automation (GAM & Reporting)](docs/05-google-workspace/gws-gam-automation.md) | Bulk user/group/device administration, license & stale-account auditing, and automated offboarding scripts using GAM | Planned |
+| [Google Workspace Incident Playbooks](docs/05-google-workspace/gws-incident-playbooks.md) | Compromised account containment, leaver/offboarding data transfer & Vault hold workflow, and Audit Log investigation | Planned |
+
 ---
 
 ## Personal Home Lab Architecture
@@ -113,11 +123,13 @@ uem-engineering/
 │   ├── 01-mobile-mdm/        # Apple ADE, Android Enterprise, MAM & incident playbooks
 │   ├── 02-windows-endpoint/  # Autopilot V1/V2, Win32 apps, patching & hardening
 │   ├── 03-macos-enterprise/  # macOS ADE, Platform SSO, DDM & shell automation
-│   └── 04-entra-automation/  # Conditional Access, PIM, Graph SDK & KQL
+│   ├── 04-entra-automation/  # Conditional Access, PIM, Graph SDK & KQL
+│   └── 05-google-workspace/  # Workspace Identity, Chrome/UEM, Gmail, Drive DLP, Vault & GAM
 ├── artifacts/
 │   ├── json-policies/        # Sanitized Intune JSON policy exports
 │   ├── powershell/           # Detection, remediation, compliance & Graph scripts
-│   └── macos-shell/          # macOS shell & Custom Attribute scripts
+│   ├── macos-shell/          # macOS shell & Custom Attribute scripts
+│   └── gam/                  # Sanitized Google Workspace GAM automation scripts
 └── assets/
     ├── diagrams/             # Architecture diagrams
     └── screenshots/          # Redacted verification evidence
@@ -130,6 +142,8 @@ uem-engineering/
 The builds in this repository map directly to enterprise endpoint and identity engineering domains covered by:
 - **Microsoft 365 Certified: Endpoint Administrator Associate (MD-102)** — Infrastructure prep, cross-platform enrollment, application lifecycle, endpoint security, and operations optimization.
 - **Microsoft Certified: Identity and Access Administrator Associate (SC-300)** — Identity governance, Conditional Access, privileged access (PIM), and workload identities.
+- **Google Cloud: Professional Google Workspace Administrator** — Identity & access, endpoint/Chrome management, mail security, Drive DLP/Vault governance, and operational automation.
+
 
 ---
 
