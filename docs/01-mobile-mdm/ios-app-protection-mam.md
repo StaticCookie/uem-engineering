@@ -91,4 +91,5 @@ Splitting App Protection into **N (`iOS 27`)** and **N-1 (`iOS 26`)** policies u
 - **Where to verify failures:** Check `Apps → Monitor → App protection status`, `Entra ID → Sign-in logs → Conditional Access tab`, and in-app diagnostics (`Help & Feedback → Intune Diagnostic Logs` in Outlook or `about:intunehelp` in Edge).
 
 ## Proof *(Optional)*
-- *(Drop 1–2 tightly cropped, redacted screenshots: the Outlook-to-Notes copy/paste block dialog, `App protection status` showing `Checked in`, or `App selective wipe` showing `Completed`—blur UPNs, Tenant IDs, and Device IDs.)*
+<img width="1244" height="290" alt="image" src="https://github.com/user-attachments/assets/68667f2f-5d58-415d-8ae6-e892d6a93837" />
+
