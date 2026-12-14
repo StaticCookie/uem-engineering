@@ -1,7 +1,9 @@
 # Apple Token Setup & Configuration
 
 ## What & Why
-Establishes the three foundational trust integrations between Apple Business Manager (ABM) and Microsoft Intune required for corporate Supervised Apple device management: **APNs** enables MDM command communication for all Apple devices, **ADE** syncs corporate serials for zero-touch Supervised enrollment, and **VPP** syncs device-based app licenses for silent deployment without requiring a user Apple Account.
+Tokens are required to complete the communications between devices or Apple services. Without valid tokens devices are unable to Enroll automatically via Intune (ADE), Download apps using the business licenses (VPP) or communicate with Intune & server commands (APNS).
+
+Tokens Establishes the three foundational trust integrations between Apple Business Manager (ABM) and Microsoft Intune required for corporate Supervised Apple device management: **APNs** enables MDM command communication for all Apple devices, **ADE** syncs corporate serials for zero-touch Supervised enrollment, and **VPP** syncs device-based app licenses for silent deployment without requiring a user Apple Account.
 
 ### Token Architecture Overview
 | Component | File Exchange | Intune Portal Path | Renewal Cycle |
