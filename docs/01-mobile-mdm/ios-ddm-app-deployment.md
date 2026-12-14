@@ -5,6 +5,8 @@ Modernizes iOS/iPadOS app delivery by introducing **Declarative Device Managemen
 
 Because DDM-managed apps do not currently support Intune MDM App Configuration Policies (`ACP-iOS-MDM-*`), this architecture runs **two ABM Locations side by side**: non-M365 apps migrate to DDM VPP, while Microsoft 365 apps remain on legacy MDM VPP until DDM app configuration reaches parity.
 
+I am specifically leaving out any lab credentials from this document, i will leave placeholders instead `(e.g. <Original ABM Location>)`
+
 ---
 
 ## Configuration
