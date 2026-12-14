@@ -1,8 +1,9 @@
 # Modern Apple ADE **Enrollment Policies** (Intune 2606+)
 
 ## What & Why
-Replaced legacy Apple ADE **Enrollment profiles** (now frozen) with Intune's modern **Enrollment policies** framework to support newer Setup Assistant screens, instant Day-0 group targeting via **Enrollment Time Grouping (ETG)**, and **Just-in-Time (JIT) registration** without relying on automatic Company Portal delivery.
+Intune has replaced legacy Apple ADE Enrollment **profiles** (now frozen) with Intune's modern Enrollment **policies** framework to support newer Setup Assistant screens, instant Day-0 group targeting via **Enrollment Time Grouping (ETG)**, and **Just-in-Time (JIT) registration** without relying on automatic Company Portal delivery.
 
+Frustratingly, in order to set them up in an existing tenant you require to manually assign devices to the new policies as existing devices will continue being directed to the deprecated enrollment profiles. Within this repo i have included a script that requires very little input and can the devices between the profiles/policies see: artifacts/powershell/Migrate-AppleADEAssignments.ps1
 ## Configuration
 
 ### 1. Prerequisites & Supporting Config
