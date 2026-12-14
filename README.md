@@ -24,7 +24,7 @@ Rather than step-by-step portal screenshots, every project in this repository do
 | [iOS/iPadOS App Deployment & DDM VPP Migration](docs/01-mobile-mdm/ios-ddm-app-deployment.md) | Legacy MDM VPP vs. DDM VPP & LoB apps, Available intent in Company Portal, per-app DDM update/domain controls, unlimited VPP licenses, and safe side-by-side token migration | Planned |
 | [iOS/iPadOS Device Compliance & Conditional Access (CA)](docs/01-mobile-mdm/ios-device-compliance.md) | Compliance policies, staged Actions for Noncompliance, Conditional Access (Compliant Device), and in-app JIT compliance | Complete |
 | [iOS/iPadOS App Protection Policies (MAM)](docs/01-mobile-mdm/ios-app-protection-mam.md) | iOS Data Protection (DLP, Apple Intelligence SDK controls), Face ID/PIN, Conditional Launch (jailbreak/min iOS), Selective Wipe, and BYOD Conditional Access | Complete |
-| [iOS/iPadOS App Configuration Policies (ACP)](docs/01-mobile-mdm/ios-app-configuration.md) | Managed Devices (MDM channel, `IntuneMAMUPN`) vs. Managed Apps (MAM channel) for Outlook, Teams, and Edge org-account lockdowns | Planned |
+| [iOS/iPadOS App Configuration Policies (ACP)](docs/01-mobile-mdm/ios-app-configuration.md) | Managed Devices (MDM channel, `IntuneMAMUPN`) vs. Managed Apps (MAM channel) for Outlook, Teams, and Edge org-account lockdowns | Complete |
 
 #### Android Enterprise
 | Project | Scope | Status |
